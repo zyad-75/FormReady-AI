@@ -1,0 +1,40 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Next.js
+node_modules/
+.next/
+.vercel/
+out/
+*.tsbuildinfo
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AI Models and Weights
+models/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+checkpoint-*/
+
+# Data and Generated Results
+data/
+results/
+*.zip
+*.log
+
+# Operating System
+.DS_Store
+Thumbs.db
