@@ -1,0 +1,50 @@
+[
+    {
+        "id": "INT001",
+        "title": "AI Engineering Internship",
+        "category": "Artificial Intelligence",
+        "required_documents": [
+            "CV",
+            "Academic Transcript",
+            "Enrollment Certificate"
+        ],
+        "requirements": [
+            "Python knowledge",
+            "Machine Learning fundamentals"
+        ],
+        "source_type": "synthetic",
+        "source_url": null
+    },
+    {
+        "id": "INT002",
+        "title": "Data Science Internship",
+        "category": "Data Science",
+        "required_documents": [
+            "CV",
+            "Academic Transcript",
+            "Cover Letter"
+        ],
+        "requirements": [
+            "Python knowledge",
+            "Statistics fundamentals"
+        ],
+        "source_type": "synthetic",
+        "source_url": null
+    },
+    {
+        "id": "INT003",
+        "title": "Software Engineering Internship",
+        "category": "Software Engineering",
+        "required_documents": [
+            "CV",
+            "Portfolio",
+            "Enrollment Certificate"
+        ],
+        "requirements": [
+            "Programming fundamentals",
+            "Git knowledge"
+        ],
+        "source_type": "synthetic",
+        "source_url": null
+    }
+]

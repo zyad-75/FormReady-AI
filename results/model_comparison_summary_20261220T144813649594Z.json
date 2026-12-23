@@ -1,0 +1,69 @@
+{
+  "dataset": "data/fine_tuning/test.jsonl",
+  "dataset_sha256": "afedc081f68594a8c0157914ce87a532d42c5980cb2402467d29b9c97e5a17aa",
+  "dataset_kind": "synthetic",
+  "sample_count": 30,
+  "seed": 42,
+  "sample_indices_zero_based": [
+    57,
+    12,
+    140,
+    125,
+    114,
+    71,
+    52,
+    279,
+    44,
+    216,
+    16,
+    15,
+    47,
+    111,
+    119,
+    258,
+    13,
+    287,
+    101,
+    214,
+    112,
+    229,
+    142,
+    3,
+    81,
+    174,
+    79,
+    110,
+    172,
+    194
+  ],
+  "evaluation": "Paired raw model outputs; no validation rule corrections",
+  "timing": "Direct generation function wall-clock time on Kaggle, not remote API latency",
+  "base": {
+    "strict_json_validity_pct": 0.0,
+    "schema_validity_after_normalization_pct": 93.33,
+    "missing_document_exact_match_pct": 46.67,
+    "readiness_accuracy_pct": 83.33,
+    "name_inconsistency_exact_match_pct": 56.67,
+    "document_extraction_micro_f1_pct": 70.83,
+    "extraction_counts": {
+      "tp": 51,
+      "fp": 17,
+      "fn": 25
+    },
+    "average_generation_seconds": 10.29
+  },
+  "fine_tuned": {
+    "strict_json_validity_pct": 100.0,
+    "schema_validity_after_normalization_pct": 100.0,
+    "missing_document_exact_match_pct": 100.0,
+    "readiness_accuracy_pct": 100.0,
+    "name_inconsistency_exact_match_pct": 100.0,
+    "document_extraction_micro_f1_pct": 100.0,
+    "extraction_counts": {
+      "tp": 76,
+      "fp": 0,
+      "fn": 0
+    },
+    "average_generation_seconds": 14.94
+  }
+}

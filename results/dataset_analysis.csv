@@ -1,0 +1,4 @@
+Split,Total Samples,Valid Samples,Invalid Samples,Complete,Incomplete,Inconsistent,Ready
+Train,2400,2400,0,1021,1379,837,563
+Validation,300,300,0,119,181,93,69
+Test,300,300,0,131,169,112,71
