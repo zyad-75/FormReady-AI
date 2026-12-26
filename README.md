@@ -129,10 +129,7 @@ Scenario	Expected Completion	Expected Status
 Missing document + different name	66.67%	Review needed
 All documents + different name	100%	Review needed
 All documents + matching names	100%	Checks complete
-<!-- Add your actual application screenshots or a recorded demo here after uploading them to the repository. Example:
-![FormReady AI interface](assets/screenshots/interface.png)
-![Application readiness report](assets/screenshots/report.png)
--->Demo access: The interactive application can be run locally using the installation instructions above. A continuously available public model-serving endpoint is not currently provided.
+link Demo:- https://github.com/user-attachments/assets/a529b80d-023a-42ad-a221-9c88dbf35c88
 📈 Results
 Dataset
 A synthetic dataset of 3,000 application scenarios was prepared for fine-tuning and evaluation.
